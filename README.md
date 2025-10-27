@@ -1,10 +1,10 @@
-# = Adventureum = 
+# = Advt = 
 ##### The world's first text-based, crowd-sourced, decentralised choose-your-own adventure game.
      
 Every situation and choice in this game has been defined by other players, and all this is stored on the Ethereum mainnet. 
 
 Play the game here:
-https://anallergytoanalogy.github.io/blockchain-adventure/
+https://Nova4050.github.io/blockchainadvt/
 
 ## Playing the game
 
